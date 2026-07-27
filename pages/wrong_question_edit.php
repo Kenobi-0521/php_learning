@@ -90,11 +90,11 @@ if (is_post()) {
         }
         $tip = '为你生成了 2 道同类练习题，快去练练手！';
         $actionLabel = '开始练习';
-        $actionUrl = url('quiz_generator.php?view=' . $setId);
+        $actionUrl = url('pages/quiz_generator.php?view=' . $setId);
     } else {
         $tip = '这道错题已加入复习队列。建议你再做 2 道同类题巩固。';
         $actionLabel = '生成同类练习题';
-        $actionUrl = url('quiz_generator.php');
+        $actionUrl = url('pages/quiz_generator.php');
     }
 
     flash('agent_tip', json_encode([

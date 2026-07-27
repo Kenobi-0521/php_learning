@@ -13,8 +13,8 @@
       <?php if (current_user()): ?>
         <a class="btn big" href="<?= url('pages/dashboard.php') ?>">进入控制台</a>
       <?php else: ?>
-        <a class="btn big" href="<?= url('register.php') ?>">免费开始</a>
-        <a class="btn ghost big" href="<?= url('login.php') ?>">登录</a>
+        <a class="btn big" href="<?= url('pages/auth/register.php') ?>">免费开始</a>
+        <a class="btn ghost big" href="<?= url('pages/auth/login.php') ?>">登录</a>
       <?php endif; ?>
     </div>
   </div>
@@ -122,7 +122,7 @@
   <h2>准备好开始高效学习了吗？</h2>
   <p>配置数据库和 DeepSeek API Key，5 分钟即可上线。</p>
   <?php if (!current_user()): ?>
-    <a class="btn big" href="<?= url('register.php') ?>">免费注册</a>
+    <a class="btn big" href="<?= url('pages/auth/register.php') ?>">免费注册</a>
   <?php endif; ?>
 </section>
 

@@ -1,1 +1,0 @@
-<?php require __DIR__ . '/pages/wrong_question_edit.php';

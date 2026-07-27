@@ -2,4 +2,10 @@ DirectoryIndex index.php
 Options -Indexes
 <IfModule mod_rewrite.c>
 RewriteEngine On
+
+# 兼容旧 URL：将根目录 stub 请求转发到 pages/
+RewriteRule ^(ai_chat|ai_history|dashboard|knowledge_base|note_edit|notes|profile|quiz_generator|study_plans|wrong_question_edit|wrong_questions)\.php$ pages/$1.php [L,QSA]
+
+# 兼容旧 URL：将根目录 auth 请求转发到 pages/auth/
+RewriteRule ^(login|register|logout)\.php$ pages/auth/$1.php [L,QSA]
 </IfModule>

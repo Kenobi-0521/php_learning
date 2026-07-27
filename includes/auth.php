@@ -17,7 +17,7 @@ function is_admin(): bool
 function require_login(): void
 {
     if (!current_user()) {
-        header('Location: ' . url('login.php'));
+        header('Location: ' . url('pages/auth/login.php'));
         exit;
     }
 }

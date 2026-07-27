@@ -33,9 +33,9 @@
         <a href="<?= url('pages/wrong_questions.php') ?>" <?= ($current_page??'')==='wrong'?'class="nav-active"':'' ?>>错题</a>
         <a href="<?= url('pages/study_plans.php') ?>"     <?= ($current_page??'')==='plans'?'class="nav-active"':'' ?>>计划</a>
       <?php endif; ?>
-      <a class="btn ghost" href="<?= url('logout.php') ?>">退出</a>
+      <a class="btn ghost" href="<?= url('pages/auth/logout.php') ?>">退出</a>
     <?php else: ?>
-      <a href="<?= url('login.php') ?>">登录</a><a class="btn" href="<?= url('register.php') ?>">注册</a>
+      <a href="<?= url('pages/auth/login.php') ?>">登录</a><a class="btn" href="<?= url('pages/auth/register.php') ?>">注册</a>
     <?php endif; ?>
     <!-- 主题切换 -->
     <button id="theme-toggle" class="tiny ghost" style="margin-left:var(--space-xs)" title="切换日间/夜间模式">

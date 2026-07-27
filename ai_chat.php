@@ -1,1 +1,0 @@
-<?php require __DIR__ . '/pages/ai_chat.php';

@@ -1,1 +1,0 @@
-<?php require __DIR__ . '/pages/study_plans.php';

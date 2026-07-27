@@ -29,5 +29,5 @@
     系统设置
   </a>
   <hr style="border:none;border-top:1px solid var(--border-subtle);margin:var(--space-md) 0">
-  <a href="<?= url('logout.php') ?>" style="color:var(--text-muted);font-size:0.82rem">退出登录</a>
+  <a href="<?= url('pages/auth/logout.php') ?>" style="color:var(--text-muted);font-size:0.82rem">退出登录</a>
 </aside>

@@ -183,7 +183,7 @@ include __DIR__ . '/../includes/header.php';
           <h3>全部完成！</h3>
           <p>你已完成所有 <?= count($viewQuestions) ?> 道练习题。</p>
           <div class="actions" style="justify-content:center;margin-top:var(--space-md)">
-            <a class="btn" href="<?= url('quiz_generator.php') ?>">返回列表</a>
+            <a class="btn" href="<?= url('pages/quiz_generator.php') ?>">返回列表</a>
           </div>
         </div>
       </div>
@@ -316,7 +316,7 @@ include __DIR__ . '/../includes/header.php';
   <?php if ($sets): ?>
     <?php foreach ($sets as $s): ?>
       <div class="list-row">
-        <a href="<?= url('quiz_generator.php?view=' . $s['id']) ?>" style="color:var(--accent);font-weight:500"><?= e($s['title']) ?></a>
+        <a href="<?= url('pages/quiz_generator.php?view=' . $s['id']) ?>" style="color:var(--accent);font-weight:500"><?= e($s['title']) ?></a>
         <small><?= e($s['created_at']) ?></small>
       </div>
     <?php endforeach; ?>
