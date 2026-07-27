@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>封面与目录</title>
+<style>
+@page { size: A4; margin: 2cm 2.5cm; }
+body {
+  font-family: "SimSun", "宋体", "Times New Roman", serif;
+  font-size: 12pt; line-height: 1.8; color: #000;
+  margin: 0; padding: 0; text-align: left;
+}
+/* 封面 */
+.cover-page {
+  text-align: center; padding-top: 2cm;
+  page-break-after: always;
+}
+.cover-page .line { text-indent: 0; margin: 6pt 0; text-align: center; }
+.cover-page .field-row {
+  text-indent: 0; margin: 12pt 0; font-size: 14pt;
+  letter-spacing: 2pt; text-align: center;
+}
+/* 目录 */
+.toc-page {
+  padding-top: 1cm; text-align: left;
+}
+.toc-title {
+  text-align: center; font-size: 18pt; font-weight: bold; margin-bottom: 30pt;
+  font-family: "SimHei", "黑体", sans-serif;
+}
+.toc-item {
+  font-size: 12pt; font-weight: bold; margin: 8pt 0 4pt 0;
+  text-indent: 0; clear: both;
+}
+.toc-sub {
+  font-size: 11pt; margin: 3pt 0 3pt 2em;
+  text-indent: 0; clear: both;
+}
+.toc-line {
+  display: flex;
+  align-items: baseline;
+  width: 100%;
+}
+.toc-line .label {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.toc-line .spacer {
+  flex: 1 1 auto;
+  min-width: 8px;
+}
+.toc-line .page {
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-family: "Times New Roman", serif;
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 封面 ===== -->
+<div class="cover-page">
+  <p class="line" style="margin-top:1.5cm;"><img src="图片1.jpg" style="width:300pt;height:auto;"></p>
+  <p class="line" style="font-size:22pt;font-weight:bold;letter-spacing:2pt;margin-top:1.5cm;">PHP-WEB全栈技术课程设计报告</p>
+  <p class="line" style="font-size:18pt;margin-top:1cm;letter-spacing:0.4pt;">项目名称：StudyMate AI 智能学习辅助平台</p>
+  <div style="margin-top:3cm;">
+    <p class="field-row">学　　院：人工智能学院</p>
+    <p class="field-row">专　　业：计算机科学与技术</p>
+    <p class="field-row">姓　　名：王洋冰</p>
+    <p class="field-row">学　　号：32023140151</p>
+  </div>
+  <div style="margin-top:1.5cm;">
+    <p class="field-row">2025 年 6 月 24 日</p>
+  </div>
+</div>
+
+<!-- ===== 目录 ===== -->
+<div class="toc-page">
+  <div class="toc-title">目　录</div>
+
+  <div class="toc-item"><div class="toc-line"><span class="label">一、引言</span><span class="spacer"></span><span class="page">1</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">1.1 项目背景</span><span class="spacer"></span><span class="page">1</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">1.2 开发环境与技术栈</span><span class="spacer"></span><span class="page">2</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">1.3 论文组织结构</span><span class="spacer"></span><span class="page">2</span></div></div>
+
+  <div class="toc-item"><div class="toc-line"><span class="label">二、系统需求分析</span><span class="spacer"></span><span class="page">4</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">2.1 功能需求</span><span class="spacer"></span><span class="page">4</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">2.2 非功能需求</span><span class="spacer"></span><span class="page">7</span></div></div>
+
+  <div class="toc-item"><div class="toc-line"><span class="label">三、系统总体设计</span><span class="spacer"></span><span class="page">8</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">3.1 系统架构设计</span><span class="spacer"></span><span class="page">8</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">3.2 请求处理流程</span><span class="spacer"></span><span class="page">9</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">3.3 文件组织结构</span><span class="spacer"></span><span class="page">9</span></div></div>
+
+  <div class="toc-item"><div class="toc-line"><span class="label">四、数据库设计</span><span class="spacer"></span><span class="page">10</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">4.1 数据库概念设计</span><span class="spacer"></span><span class="page">10</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">4.2 核心表结构说明</span><span class="spacer"></span><span class="page">10</span></div></div>
+
+  <div class="toc-item"><div class="toc-line"><span class="label">五、功能模块详细设计与实现</span><span class="spacer"></span><span class="page">13</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.1 用户认证模块</span><span class="spacer"></span><span class="page">13</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.2 AI 智能对话模块</span><span class="spacer"></span><span class="page">13</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.3 笔记管理模块</span><span class="spacer"></span><span class="page">14</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.4 错题本模块</span><span class="spacer"></span><span class="page">15</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.5 学习计划模块</span><span class="spacer"></span><span class="page">15</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.6 AI 题目生成模块</span><span class="spacer"></span><span class="page">15</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.7 知识库模块</span><span class="spacer"></span><span class="page">16</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.8 Agent 学习画像系统</span><span class="spacer"></span><span class="page">16</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.9 科目管理模块</span><span class="spacer"></span><span class="page">17</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">5.10 后台管理模块</span><span class="spacer"></span><span class="page">17</span></div></div>
+
+  <div class="toc-item"><div class="toc-line"><span class="label">六、前端设计与实现</span><span class="spacer"></span><span class="page">18</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">6.1 设计主题</span><span class="spacer"></span><span class="page">15</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">6.2 CSS 模块化架构</span><span class="spacer"></span><span class="page">18</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">6.3 交互与动效</span><span class="spacer"></span><span class="page">18</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">6.4 响应式布局</span><span class="spacer"></span><span class="page">19</span></div></div>
+
+  <div class="toc-item"><div class="toc-line"><span class="label">七、安全机制</span><span class="spacer"></span><span class="page">20</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">7.1 密码安全</span><span class="spacer"></span><span class="page">20</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">7.2 SQL 注入防护</span><span class="spacer"></span><span class="page">20</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">7.3 CSRF 防护</span><span class="spacer"></span><span class="page">20</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">7.4 XSS 防护</span><span class="spacer"></span><span class="page">20</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">7.5 权限控制</span><span class="spacer"></span><span class="page">21</span></div></div>
+
+  <div class="toc-item"><div class="toc-line"><span class="label">八、遇到的问题与解决方案</span><span class="spacer"></span><span class="page">22</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">8.1 主题切换按钮无法正常使用</span><span class="spacer"></span><span class="page">22</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">8.2 用户自建科目无法删除</span><span class="spacer"></span><span class="page">22</span></div></div>
+
+  <div class="toc-item"><div class="toc-line"><span class="label">九、总结与展望</span><span class="spacer"></span><span class="page">23</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">9.1 工作总结</span><span class="spacer"></span><span class="page">23</span></div></div>
+  <div class="toc-sub"><div class="toc-line"><span class="label">9.2 有待改进的地方</span><span class="spacer"></span><span class="page">23</span></div></div>
+
+</div>
+
+</body>
+</html>

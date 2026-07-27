@@ -1,0 +1,16 @@
+/* ============================================================
+   StudyMate AI — 主样式入口 v2
+   "傍晚书房" 设计系统
+   按顺序导入所有模块：
+     1. tokens     — 设计令牌（CSS 变量）
+     2. base       — 重置、排版、全局
+     3. layout     — 布局、导航、光斑、首页落地页
+     4. components — 按钮、卡片、徽章、消息、Toast
+     5. animations — 关键帧动画
+   ============================================================ */
+
+@import 'tokens.css';
+@import 'base.css';
+@import 'layout.css';
+@import 'components.css';
+@import 'animations.css';

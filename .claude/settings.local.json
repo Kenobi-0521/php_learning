@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find D:/phpstudy_pro/studymate-ai -type d -not -path '*/\\\\.*' -not -path '*/node_modules/*' -not -path '*/vendor/*' -not -path '*/.git/*' -not -path '*/dist/*' -not -path '*/build/*' -not -path '*/cache/*' -not -path '*/runtime/*' -not -path '*/uploads/*' -not -path '*/logs/*')"
+    ]
+  }
+}
