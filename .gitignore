@@ -38,3 +38,7 @@ node_modules/
 # 发布包
 *.zip
 *.tar.gz
+
+# 学习笔记 + AI 对话上下文（项目相关，不提交）
+git学习笔记.txt
+CLAUDE.md
